@@ -8,12 +8,6 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
   </script>
-  <!-- End Google Tag Manager -->  <!-- Google Tag Manager: as high in <head> as possible -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-5SZGRC4T');</script>
   <!-- End Google Tag Manager -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,10 +16,6 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5SZGRC4T"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
   <!-- Required by the brief: the page must say it is a demo -->
   <div class="demo-bar" role="note">
     Projekt edukacyjny – demonstracja. Oferta i osoby są fikcyjne, formularz niczego nie wysyła.
@@ -67,109 +57,3 @@
           </li>
           <li class="card">
             <h3>Jasny dalszy plan</h3>
-            <p>Regularne zajęcia: 150 zł / 60 min, prowadzi Marta. Możesz zacząć od lekcji próbnej albo od razu zapisać się na zajęcia.</p>
-          </li>
-        </ul>
-        <!-- Same goal (the form), different entry: pre-selects "regular" in the form -->
-        <a href="#lead-form" class="btn js-cta" id="cta-oferta" data-cta-location="oferta" data-plan="regular">
-          Zapisz się na regularne zajęcia
-        </a>
-      </div>
-    </section>
-
-    <section class="section faq" aria-labelledby="faq-title">
-      <div class="container">
-        <h2 id="faq-title">Najczęstsze pytania</h2>
-        <!-- <details> is keyboard accessible without extra JS -->
-        <details data-faq-id="online">
-          <summary>Czy zajęcia online działają? Muszę włączać kamerę?</summary>
-          <p>Pracujemy na wspólnej tablicy, więc widzisz każdy krok rozwiązania. Kamera jest opcjonalna, wystarczy mikrofon.</p>
-        </details>
-        <details data-faq-id="brak-zadania">
-          <summary>Nie mam swojego zadania. Co wtedy?</summary>
-          <p>Nic nie szkodzi. Zaczniemy od podstaw i sprawdzimy, od którego miejsca warto zacząć naukę.</p>
-        </details>
-        <details data-faq-id="cena">
-          <summary>Ile kosztują zajęcia po lekcji próbnej?</summary>
-          <p>Lekcja próbna jest bezpłatna i do niczego nie zobowiązuje. Regularne zajęcia kosztują 150 zł za 60 minut. Jeśli sposób pracy Ci nie pasuje, po prostu nie umawiasz kolejnych zajęć.</p>
-        </details>
-        <details data-faq-id="bez-proby">
-          <summary>Czy muszę zaczynać od lekcji próbnej?</summary>
-          <p>Nie. Jeśli wiesz, że chcesz się uczyć, wybierz w formularzu „Regularne zajęcia”. Pierwsze spotkanie i tak zaczniemy od sprawdzenia, od czego warto zacząć.</p>
-        </details>
-        <details data-faq-id="po-zgloszeniu">
-          <summary>Co się dzieje po wysłaniu zgłoszenia?</summary>
-          <p>W prawdziwej usłudze odpisalibyśmy w ciągu 24 godzin, żeby ustalić godzinę. Na tej stronie demonstracyjnej zgłoszenie nie jest nigdzie wysyłane.</p>
-        </details>
-      </div>
-    </section>
-
-    <section class="section form-section" aria-labelledby="form-title">
-      <div class="container container--narrow">
-        <h2 id="form-title">Umów lekcję próbną lub zapisz się na zajęcia</h2>
-        <p>Wybierz rodzaj zgłoszenia, podaj e-mail i dogodny termin. Odpiszemy w ciągu 24 godzin, żeby ustalić godzinę.
-          <strong>To strona demonstracyjna – zgłoszenie nie zostanie wysłane.</strong> Używaj danych fikcyjnych, np. test@example.com.</p>
-
-        <!-- Text fields have no "name" on purpose; method="post" so that even without JS nothing lands in the URL -->
-        <form id="lead-form" method="post" novalidate>
-          <fieldset class="field choice">
-            <legend>Czego szukasz? <span class="req" aria-hidden="true">*</span><span class="sr-only">(wymagane)</span></legend>
-            <label class="choice__opt">
-              <input type="radio" name="plan" id="plan-trial" value="trial" checked>
-              Bezpłatna lekcja próbna (30 min)
-            </label>
-            <label class="choice__opt">
-              <input type="radio" name="plan" id="plan-regular" value="regular">
-              Regularne zajęcia (150 zł / 60 min)
-            </label>
-          </fieldset>
-
-          <div class="field">
-            <label for="email">E-mail <span class="req" aria-hidden="true">*</span><span class="sr-only">(wymagane)</span></label>
-            <input id="email" type="email" autocomplete="email" required aria-describedby="email-error">
-            <p class="error" id="email-error" aria-live="polite"></p>
-          </div>
-
-          <div class="field">
-            <label for="termin">Preferowany termin <span class="req" aria-hidden="true">*</span><span class="sr-only">(wymagane)</span></label>
-            <select id="termin" required aria-describedby="termin-error">
-              <option value="">– wybierz –</option>
-              <option value="weekday">Dzień roboczy, po 16:00</option>
-              <option value="weekend">Weekend</option>
-            </select>
-            <p class="error" id="termin-error" aria-live="polite"></p>
-          </div>
-
-          <div class="field">
-            <label for="dzial">Dział, z którym masz problem (opcjonalnie)</label>
-            <select id="dzial">
-              <option value="">– nie wiem / wszystko –</option>
-              <option value="funkcje">Funkcje i równania</option>
-              <option value="geometria">Geometria i dowody</option>
-              <option value="optymalizacja">Optymalizacja i pochodne</option>
-              <option value="prawdopodobienstwo">Prawdopodobieństwo i kombinatoryka</option>
-            </select>
-          </div>
-
-          <button type="submit" class="btn btn--full" id="lead-submit">Wyślij zgłoszenie</button>
-          <p class="success" id="lead-success" role="status" hidden>
-            Demonstracja zakończona – dane nie zostały wysłane.
-          </p>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p><strong>Projekt edukacyjny.</strong> Oferta, cena i prowadząca są fikcyjne. Strona służy do nauki analityki internetowej.</p>
-      <p>Za Twoją zgodą strona korzysta z narzędzi pomiarowych: Google Tag Manager, Google Analytics 4, Meta Pixel i Microsoft Clarity. Wartości pól formularza nie są przekazywane do żadnego z nich.</p>
-      <p>Ilustracja: własna grafika SVG przygotowana z pomocą AI (Claude).</p>
-      <!-- Wired to Cookiebot.renew() in module 3 -->
-      <button type="button" class="link-btn" id="privacy-settings">Ustawienia prywatności</button>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
