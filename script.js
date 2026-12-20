@@ -8,6 +8,10 @@ document.querySelectorAll('.js-cta').forEach((cta) => {
       event: 'cta_click',
       cta_location: cta.dataset.ctaLocation
     });
+    // Pre-select the matching option. Setting .checked from code fires no
+    // input/change event, so this does NOT count as form_start.
+    const option = document.getElementById('plan-' + cta.dataset.plan);
+    if (option && !leadSent) option.checked = true;
   });
 });
 
