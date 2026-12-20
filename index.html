@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rozszerzona bez paniki – korepetycje z matematyki rozszerzonej (demo)</title>
+  <meta name="description" content="Bezpłatna lekcja próbna online z matematyki rozszerzonej: rozpiszemy zadanie otwarte, z którym utknąłeś, albo zaczniemy od podstaw. Strona demonstracyjna projektu edukacyjnego.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Required by the brief: the page must say it is a demo -->
+  <div class="demo-bar" role="note">
+    Projekt edukacyjny – demonstracja. Oferta i osoby są fikcyjne, formularz niczego nie wysyła.
+  </div>
+
+  <header class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow">Matematyka rozszerzona · matura</p>
+        <h1>Wiesz, jakie są wzory, ale nie wiesz, jak zacząć zadanie?</h1>
+        <p class="lead">
+          30 minut online, bez zobowiązań. Możesz przynieść zadanie otwarte, z którym utknąłeś,
+          albo zaczniemy od podstaw.
+        </p>
+        <p class="price">Lekcja próbna: <strong>0 zł</strong> · później 150 zł / 60 min</p>
+        <!-- Stable IDs for analytics: text may change, IDs must not -->
+        <a href="#lead-form" class="btn js-cta" id="cta-hero" data-cta-location="hero">
+          Umów bezpłatną lekcję próbną
+        </a>
+      </div>
+      <img class="hero__img" src="assets/hero.svg" width="480" height="360"
+           alt="Ilustracja: tablica z wykresem funkcji i rozpisanym zadaniem">
+    </div>
+  </header>
+
+  <main>
+    <!-- Measured with GTM Element Visibility: id must stay "oferta" -->
+    <section id="oferta" class="section offer" aria-labelledby="oferta-title">
+      <div class="container">
+        <h2 id="oferta-title">Jak wygląda lekcja próbna</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>30 minut online</h3>
+            <p>Google Meet i tablica online. Kamera nie jest obowiązkowa.</p>
+          </li>
+          <li class="card">
+            <h3>Twoje tempo</h3>
+            <p>Przynosisz zadanie, z którym utknąłeś, albo zaczynamy od podstaw.</p>
+          </li>
+          <li class="card">
+            <h3>Jasny dalszy plan</h3>
+            <p>Po lekcji wiesz, nad czym pracować. Regularne zajęcia: 150 zł / 60 min, prowadzi Marta.</p>
+          </li>
+        </ul>
+        <a href="#lead-form" class="btn js-cta" id="cta-oferta" data-cta-location="oferta">
+          Umów bezpłatną lekcję próbną
+        </a>
+      </div>
+    </section>
+
+    <section class="section faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title">Najczęstsze pytania</h2>
+        <!-- <details> is keyboard accessible without extra JS -->
+        <details data-faq-id="online">
+          <summary>Czy zajęcia online działają? Muszę włączać kamerę?</summary>
+          <p>Pracujemy na wspólnej tablicy, więc widzisz każdy krok rozwiązania. Kamera jest opcjonalna, wystarczy mikrofon.</p>
+        </details>
+        <details data-faq-id="brak-zadania">
+          <summary>Nie mam swojego zadania. Co wtedy?</summary>
+          <p>Nic nie szkodzi. Zaczniemy od podstaw i sprawdzimy, od którego miejsca warto zacząć naukę.</p>
+        </details>
+        <details data-faq-id="cena">
+          <summary>Ile kosztują zajęcia po lekcji próbnej?</summary>
+          <p>Lekcja próbna jest bezpłatna i do niczego nie zobowiązuje. Regularne zajęcia kosztują 150 zł za 60 minut. Jeśli sposób pracy Ci nie pasuje, po prostu nie umawiasz kolejnych zajęć.</p>
+        </details>
+        <details data-faq-id="po-zgloszeniu">
+          <summary>Co się dzieje po wysłaniu zgłoszenia?</summary>
+          <p>W prawdziwej usłudze odpisalibyśmy w ciągu 24 godzin, żeby ustalić godzinę. Na tej stronie demonstracyjnej zgłoszenie nie jest nigdzie wysyłane.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section form-section" aria-labelledby="form-title">
+      <div class="container container--narrow">
+        <h2 id="form-title">Umów bezpłatną lekcję próbną</h2>
+        <p>Podaj e-mail i dogodny termin. Odpiszemy w ciągu 24 godzin, żeby ustalić godzinę.
+          <strong>To strona demonstracyjna – zgłoszenie nie zostanie wysłane.</strong> Używaj danych fikcyjnych, np. test@example.com.</p>
+
+        <!-- Fields have no "name" attributes on purpose: even without JS the browser has nothing to put in the URL -->
+        <form id="lead-form" novalidate>
+          <div class="field">
+            <label for="email">E-mail <span class="req" aria-hidden="true">*</span><span class="sr-only">(wymagane)</span></label>
+            <input id="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="error" id="email-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="termin">Preferowany termin <span class="req" aria-hidden="true">*</span><span class="sr-only">(wymagane)</span></label>
+            <select id="termin" required aria-describedby="termin-error">
+              <option value="">– wybierz –</option>
+              <option value="weekday">Dzień roboczy, po 16:00</option>
+              <option value="weekend">Weekend</option>
+            </select>
+            <p class="error" id="termin-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="dzial">Dział, z którym masz problem (opcjonalnie)</label>
+            <select id="dzial">
+              <option value="">– nie wiem / wszystko –</option>
+              <option value="funkcje">Funkcje i równania</option>
+              <option value="geometria">Geometria i dowody</option>
+              <option value="optymalizacja">Optymalizacja i pochodne</option>
+              <option value="prawdopodobienstwo">Prawdopodobieństwo i kombinatoryka</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn--full" id="lead-submit">Wyślij zgłoszenie</button>
+          <p class="success" id="lead-success" role="status" hidden>
+            Demonstracja zakończona – dane nie zostały wysłane.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Projekt edukacyjny.</strong> Oferta, cena i prowadząca są fikcyjne. Strona służy do nauki analityki internetowej.</p>
+      <p>Za Twoją zgodą strona korzysta z narzędzi pomiarowych: Google Tag Manager, Google Analytics 4, Meta Pixel i Microsoft Clarity. Wartości pól formularza nie są przekazywane do żadnego z nich.</p>
+      <p>Ilustracja: własna grafika SVG przygotowana z pomocą AI (Claude).</p>
+      <!-- Wired to Cookiebot.renew() in module 3 -->
+      <button type="button" class="link-btn" id="privacy-settings">Ustawienia prywatności</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

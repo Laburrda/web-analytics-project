@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Tablica z wykresem funkcji i rozpisanym zadaniem">
+  <!-- Board -->
+  <rect x="20" y="20" width="440" height="300" rx="14" fill="#1f3b2e"/>
+  <rect x="20" y="20" width="440" height="300" rx="14" fill="none" stroke="#a87a4a" stroke-width="10"/>
+  <rect x="150" y="318" width="180" height="10" rx="4" fill="#a87a4a"/>
+  <!-- Axes -->
+  <g stroke="#e8efe9" stroke-width="2" fill="none" stroke-linecap="round">
+    <line x1="60" y1="200" x2="250" y2="200"/>
+    <line x1="100" y1="280" x2="100" y2="60"/>
+    <polyline points="244,195 250,200 244,205"/>
+    <polyline points="95,66 100,60 105,66"/>
+  </g>
+  <!-- Parabola -->
+  <path d="M70 90 Q 150 330 230 90" fill="none" stroke="#f5b400" stroke-width="3"/>
+  <circle cx="150" cy="210" r="5" fill="#ff7a59"/>
+  <!-- Handwritten-like solution steps -->
+  <g fill="#e8efe9" font-family="Georgia, serif" font-size="20">
+    <text x="275" y="80">f(x) = x² − 4x + 3</text>
+    <text x="275" y="120">Δ = 16 − 12 = 4</text>
+    <text x="275" y="160">x₁ = 1,  x₂ = 3</text>
+    <text x="275" y="200">W = (2, −1)</text>
+  </g>
+  <path d="M275 220 l10 10 l20 -22" fill="none" stroke="#7ee08a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Chalk -->
+  <rect x="360" y="306" width="36" height="8" rx="3" fill="#f2f2f2"/>
+</svg>
